@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# Runtime state
+appsettings.json
+state.json
+
+# User-specific VS/Rider files
+.vs/
+*.user
+*.suo
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
